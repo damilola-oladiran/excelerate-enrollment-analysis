@@ -127,17 +127,17 @@ A second reading of completion rate, Completed ÷ all registrations, gives 18.2%
 - Three charts: registrations by application status, by completion outcome and by funding category
 - Filters: signup date range, plus drop-downs for funding category, host country, gender, home country, degree level, application status and completion status
 
-![Dashboard Page 1: Overview](screenshots/Dashboard_Page1_Overview.png)
+![Dashboard Page 1: Overview](Dashboard_Page1_Overview.png)
 
 **Filter tests (checked against SQL):**
 
 Self-Funded: 7,394 registrations and 41.70% completion rate.
 
-![Filter test: Self-Funded](screenshots/Filter_test_Self-Funded.png)
+![Filter test: Self-Funded](Filter_test_Self-Funded.png)
 
 September 2023: 1,098 registrations.
 
-![Filter test: September 2023](screenshots/Filter_test_Sep2023.png)
+![Filter test: September 2023](Filter_test_Sep2023.png)
 
 ### Dashboard, Page 2 (Programs and Learners)
 
@@ -152,7 +152,7 @@ The same filters apply on both pages (they are shared across the report).
 - Bottom 10 programs by registrations (837 to 896 each)
 - Top 10 programs by completion rate (42.13% to 44.70%, against 40.34% overall)
 
-![Dashboard Page 2: Programs and Learners](screenshots/Dashboard_Page2_Programs_and_Learners.png)
+![Dashboard Page 2: Programs and Learners](Dashboard_Page2_Programs_and_Learners.png)
 
 ### Validation: Page 2
 
